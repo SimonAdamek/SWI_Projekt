@@ -1,0 +1,4 @@
+# SIMULACE C12 (SIM-P1) – nejde o skutečný experiment. Výstup níže je skutečný výstup aplikace/skriptu z běhu 2026-12-03.
+user ucastnik-a@example.test id=9: 1 reservation(s)
+{"id": 1480, "user_id": 9, "screening_id": 5, "state": "CONFIRMED", "created_at": "2026-12-03T07:41:38.663Z", "confirmed_at": "2026-12-03T07:41:38Z", "pending_until": null, "cancelled_at": null}
+  seats: C4 occupied=True, C5 occupied=True

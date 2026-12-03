@@ -1,0 +1,22 @@
+# Výstup sim_ui_driver.js (headless Chromium, Playwright), běh 2026-12-03, časy UTC (Praha = UTC+1).
+# SIMULACE – kroky prohlížeče provedl skript, ne člověk. Hlášky a stav jsou skutečné výstupy aplikace.
+2026-12-03T07:41:30.490Z shot a2-01-swagger
+SWAGGER ops: 
+2026-12-03T07:41:32.272Z shot a1-01-login
+2026-12-03T07:41:34.412Z shot a1-02-home
+2026-12-03T07:41:35.259Z shot a1-03-movie-selected
+AFTER MOVIE (levý sloupec): ... / Vyber zvýrazněný den v kalendáři pro výběr promítání. / ...
+2026-12-03T07:41:36.107Z shot a1-04-day
+DAY: ... / Zpět na seznam / Pulp Fiction: Historky z podsvětí / ... / Sobota 5. Prosince / 14:00 / 21:30
+2026-12-03T07:41:37.656Z shot a1-05-seatmap
+2026-12-03T07:41:38.155Z shot a1-06-orphan
+ORPHAN MSG: Tento výběr by nechal osamocené volné sedadlo v řadě E - uprav výběr, než budeš moct rezervovat. | button: Rezervovat (2) disabled= true
+2026-12-03T07:41:38.638Z shot a1-07-selected
+2026-12-03T07:41:40.189Z shot a1-08-result
+RESULT MSG: Rezervace potvrzena (2 sedadla).
+2026-12-03T07:41:41.038Z shot a1-09-after-hotovo
+AFTER HOTOVO: Cinema Reservations / Divák / Odhlásit / ... (zpět na detailu filmu; žádné číslo rezervace ani přehled)
+
+# Doplňková kontrola (pw.js): přihlášení jen s e-mailem, pole Heslo prázdné
+url http://localhost:5173/login | password valid: false | msg: Please fill out this field.
+# (prohlížeč v kontejneru měl anglickou lokalizaci; český prohlížeč ukáže „Vyplňte toto pole.“). Účet se nevytvořil.

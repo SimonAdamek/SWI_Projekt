@@ -1,0 +1,6 @@
+# SIMULACE C12 (SIM-P1) – nejde o skutečný experiment. Výstup níže je skutečný výstup aplikace/skriptu z běhu 2026-12-03.
+Fixture sheet (INTERNAL), prepared 2026-12-03 08:40:41 Europe/Prague, API http://127.0.0.1:8000
+  screening  id=5  Pulp Fiction: Historky z podsvětí  Saturday 05. 12. 2026 21:30  Hall 1
+  F-PEND     reservation 1478  viewer2@example.com  seats J3, J4  state PENDING_APPROVAL  pending_until 09:10:41
+  F-CONF     reservation 1479  viewer3@example.com  seats I1, I2  state CONFIRMED
+  box office user_id=7

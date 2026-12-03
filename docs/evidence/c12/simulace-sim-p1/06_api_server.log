@@ -1,0 +1,57 @@
+# SIMULACE C12 (SIM-P1) – nejde o skutečný experiment. Výstup níže je skutečný výstup aplikace/skriptu z běhu 2026-12-03.
+INFO:     Started server process [441]
+INFO:     Waiting for application startup.
+2026-12-03T07:40:35Z INFO cinema startup db=validation.sqlite3 action=created
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:42564 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42574 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42580 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42592 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42596 - "GET /screenings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42604 - "GET /screenings/2/availability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42612 - "GET /screenings/3/availability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42624 - "GET /screenings/4/availability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42630 - "GET /screenings/5/availability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42632 - "POST /reservations HTTP/1.1" 201 Created
+INFO:     127.0.0.1:42646 - "POST /reservations/1478/confirm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42662 - "GET /reservations/1478 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42664 - "POST /reservations HTTP/1.1" 201 Created
+INFO:     127.0.0.1:42672 - "POST /reservations/1479/confirm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42678 - "GET /reservations/1479 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42694 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33582 - "GET /screenings/5/availability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33592 - "GET /screenings/5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33606 - "GET /screenings?movie_id=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51578 - "POST /reservations/1478/confirm HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:51582 - "POST /reservations/1478/decision HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:51594 - "POST /auth/login HTTP/1.1" 200 OK
+2026-12-03T07:41:09Z INFO cinema decision reservation=1478 decision=approve by=BOX_OFFICE outcome=CONFIRMED
+INFO:     127.0.0.1:51606 - "POST /reservations/1478/decision HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51616 - "GET /reservations/1478 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51620 - "GET /screenings/5/availability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59204 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59206 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59216 - "GET /movies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59232 - "GET /screenings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59248 - "GET /movies HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59264 - "GET /screenings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49298 - "GET /screenings/5/availability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49306 - "GET /screenings/5/availability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49320 - "POST /reservations HTTP/1.1" 201 Created
+INFO:     127.0.0.1:49328 - "POST /reservations/1480/confirm HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49330 - "GET /screenings/5/availability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38010 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38018 - "GET /users/9/reservations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38028 - "GET /reservations/1480 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38032 - "GET /screenings/5/availability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38034 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38040 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38346 - "GET /reservations/1478 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38362 - "GET /screenings/5/availability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38374 - "GET /reservations/1479 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38378 - "GET /screenings/5/availability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38394 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38404 - "GET /users/9/reservations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38416 - "GET /reservations/1480 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38418 - "GET /screenings/5/availability HTTP/1.1" 200 OK
